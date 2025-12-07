@@ -1,0 +1,17 @@
+{
+  "name": "downny-server",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "bun-types": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@distube/yt-dlp": "^2.0.1",
+    "@elysiajs/cors": "^1.4.0",
+    "@sinclair/typebox": "^0.34.41",
+    "elysia": "latest"
+  }
+}
